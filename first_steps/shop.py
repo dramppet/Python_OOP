@@ -37,3 +37,17 @@ class Shop:
 
     def __str__(self) -> str:
         return f"Shop: {self.name}, Items: {', '.join(self.items)}"
+
+shop = Shop("My Shop", ["Apples", "Bananas", "Cucumbers"])
+
+print(shop.get_items_count())
+print(shop.contains_item("APPLES"))
+
+shop.add_item("Tomatoes")
+shop.remove_item("BANANAS")
+
+print(shop.get_items())
+print(shop)
+
+shop.clear_items()
+print(shop.get_items_count())
