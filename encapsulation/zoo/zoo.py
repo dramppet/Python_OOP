@@ -1,4 +1,3 @@
-from multiprocessing.pool import worker
 from typing import List
 from animal import Animal
 from worker import Worker
